@@ -1,0 +1,1 @@
+package com.orochi.visuals.setting; public class NumberSetting extends Setting { public double value, min, max, inc; public NumberSetting(String n, double v, double mn, double mx, double i) { super(n); value = v; min = mn; max = mx; inc = i; } public void setValue(double v) { double p = 1.0 / inc; value = Math.round(Math.max(min, Math.min(max, v)) * p) / p; } }

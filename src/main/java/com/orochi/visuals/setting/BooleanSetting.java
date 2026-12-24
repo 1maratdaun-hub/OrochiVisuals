@@ -1,0 +1,1 @@
+package com.orochi.visuals.setting; public class BooleanSetting extends Setting { public boolean enabled; public BooleanSetting(String n, boolean v) { super(n); enabled = v; } public void toggle() { enabled = !enabled; } }
