@@ -1,0 +1,1 @@
+package com.orochi.visuals.module.impl; import com.orochi.visuals.module.Module; public class ShiftTabModule extends Module { public boolean toggledTab = false; public ShiftTabModule() { super("ShiftTab", "Toggle Tab list without holding", false); } }

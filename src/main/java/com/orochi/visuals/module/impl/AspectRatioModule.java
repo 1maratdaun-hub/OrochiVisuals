@@ -1,0 +1,1 @@
+package com.orochi.visuals.module.impl; import com.orochi.visuals.module.Module; import com.orochi.visuals.setting.NumberSetting; public class AspectRatioModule extends Module { public NumberSetting ratio = new NumberSetting("Aspect Ratio", 1.77, 0.5, 3.0, 0.05); public AspectRatioModule() { super("AspectRatio", "Stretch screen ratio", false); addSettings(ratio); } }
